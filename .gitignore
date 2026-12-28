@@ -1,0 +1,13 @@
+setup.local.sh
+.env*
+*.pem
+*.key
+data/
+ckpt/
+work_dirs/
+*.pkl
+*.pth
+*.ckpt
+*.db
+*.tar*
+__pycache__/
